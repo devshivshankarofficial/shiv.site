@@ -24,3 +24,5 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* utility to apply the SVG goo filter without inline styles */
+.goo { filter: url(#goo); }

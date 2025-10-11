@@ -1,0 +1,16 @@
+{
+  "name": "Shiv Shankar Dev",
+  "short_name": "Shiv.dev",
+  "description": "Student founder building SwaraConnects - a living student ecosystem.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

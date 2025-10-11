@@ -1,0 +1,36 @@
+/* Tailwind v4 core (includes preflight + utilities) */
+@import "tailwindcss";
+
+/* If you prefer explicit imports instead of the single line above, use:
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+*/
+
+/* Token shims for classes referenced in static markup */
+:root {
+  --bg: #0b0b0c;
+  --fg: #f3f4f6;
+  --card: #0f1115;
+  --border: #2a2f3a;
+  --muted: #9ca3af;
+  --accent-bg: rgba(255, 255, 255, 0.05);
+}
+
+.bg-background { background-color: var(--bg); }
+.text-foreground { color: var(--fg); }
+.text-muted-foreground { color: var(--muted); }
+.bg-card { background-color: var(--card); }
+.border-border { border-color: var(--border); }
+.bg-accent { background-color: var(--accent-bg); }
+
+/* opacity variants used in the component */
+.bg-card\/60 { background-color: rgba(15, 17, 21, 0.6); }
+.bg-card\/70 { background-color: rgba(15, 17, 21, 0.7); }
+.border-border\/60 { border-color: rgba(42, 47, 58, 0.6); }
+.bg-accent\/50 { background-color: rgba(255, 255, 255, 0.05); }
+
+/* backdrop support fallback */
+.supports-\[backdrop-filter\]\:bg-background\/50 { background-color: rgba(11, 11, 12, 0.5); }
+
+/* helper width used by layout */
+.max-w-6xl { max-width: 72rem; }
